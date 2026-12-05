@@ -1,0 +1,3 @@
+pytest
+# optional, only for the run mode:
+faster-whisper
